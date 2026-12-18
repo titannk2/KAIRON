@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080311">
+
+    <title>KAIRON - Your AI Companion</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="app" id="app">
+
+        <header class="top-bar">
+            <button class="menu-btn" id="menuBtn" aria-label="Menu">
+                ☰
+            </button>
+
+            <div class="brand">
+                <span class="brand-icon">Q</span>
+                <span>KAIRON</span>
+            </div>
+
+            <button class="profile-btn" aria-label="Profile">
+                ♙
+            </button>
+        </header>
+		<div class="menu-overlay" id="menuOverlay"></div>
+
+        <aside class="side-menu" id="sideMenu">
+            <div class="menu-header">
+                <div class="menu-logo">Q</div>
+                <div>
+                    <h2>KAIRON</h2>
+                    <span>Your AI Companion</span>
+                </div>
+            </div>
+
+            <button class="menu-item" id="newChatBtn">
+                <span>＋</span>
+                گفت‌وگوی جدید
+            </button>
+
+            <button class="menu-item" id="historyBtn">
+                <span>◷</span>
+                تاریخچه گفتگوها
+            </button>
+
+            <button class="menu-item" id="settingsBtn">
+                <span>⚙</span>
+                تنظیمات
+            </button>
+
+            <div class="menu-divider"></div>
+
+            <button class="menu-item" id="accountBtn">
+                <span>♙</span>
+                ورود یا ثبت‌نام
+            </button>
+
+            <div class="menu-footer">
+                KAIRON · Version 1.0
+            </div>
+        </aside>
+        <main class="main-content">
+
+            <section class="welcome-section">
+                <div class="main-logo">Q</div>
+
+                <h1>KAIRON</h1>
+
+                <p>Your AI Companion</p>
+            </section>
+
+            <section class="chat-area" id="chatArea">
+                <div class="welcome-message">
+                    <h2>Welcome to KAIRON</h2>
+                    <p>How can I help you today?</p>
+                </div>
+            </section>
+
+        </main>
+
+        <footer class="chat-footer">
+
+            <div class="input-container">
+
+                <button class="voice-btn" id="voiceBtn"
+                    aria-label="Voice chat">
+                    ♫
+                </button>
+
+                <input
+                    type="text"
+                    id="messageInput"
+                    placeholder="هر چیزی می‌خوای بپرس..."
+                    autocomplete="off"
+                >
+
+                <button class="send-btn" id="sendBtn"
+                    aria-label="Send">
+                    ➤
+                </button>
+
+            </div>
+
+        </footer>
+
+        <div class="voice-screen" id="voiceScreen">
+            <button class="close-voice" id="closeVoice">✕</button>
+           <div class="voice-orb" id="voiceOrb">
+    <div class="voice-bars">
+        <i></i>
+        <i></i>
+        <i></i>
+        <i></i>
+        <i></i>
+        <i></i>
+        <i></i>
+    </div>
+</div>
+            <h2>KAIRON VOICE</h2>
+            <p id="voiceStatus">در انتظار شروع مکالمه...</p>
+        </div>
+
+    </div>
+
+    <script src="js/app.js"></script>
+
+</body>
+</html>
